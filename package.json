@@ -1,6 +1,6 @@
 {
   "name": "larvitmail",
-  "version": "3.0.185",
+  "version": "3.0.186",
   "description": "nodemailer wrapper",
   "main": "index.js",
   "files": [
@@ -15,7 +15,7 @@
     "nodemailer": "10.6.1"
   },
   "devDependencies": {
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "globals": "17.14.0",
     "mailparser": "3.15.0",
     "nyc": "18.0.0",
